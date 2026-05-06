@@ -1,2 +1,4 @@
 i am master
+footer1
 i am login
+header1
